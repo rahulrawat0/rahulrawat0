@@ -4,7 +4,7 @@
 
 I make coding, AI aur tech asaan Hinglish mein — bina ghumaye, seedha point par.
 
-## 🔭 What I do
+## 🛠️ What I do
 
 - 💻 Coding tutorials — Python, Java, JavaScript, SQL, Git
 - 🤖 AI tools aur practical workflows
@@ -24,8 +24,7 @@ Delhi, India
 ## 🤝 Connect with me
 
 - 📸 Instagram: [@rahul__rawat_](https://www.instagram.com/rahul__rawat_/)
-- 💻 GitHub: [@rahulrawat0](https://github.com/rahulrawat0)
-- 𝕏 X: [@rahulofficiall](https://x.com/rahulofficiall)
+- 🐙 GitHub: [@rahulrawat0](https://github.com/rahulrawat0)
 - ▶️ YouTube: [@rahulrawat8368](https://www.youtube.com/@rahulrawat8368)
 
 ---
